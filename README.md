@@ -173,8 +173,8 @@ cd chuk-virtual-fs
 # Install in development mode with all dependencies
 pip install -e ".[dev,s3,e2b]"
 
-# Using uv
-uv pip install -e ".[dev,s3,e2b]"
+# Using uv (installs the dev dependency group)
+uv sync --dev
 ```
 
 ## 📚 Examples
